@@ -23,7 +23,7 @@
     "babel-eslint": "^8.0.2",
     "broccoli-asset-rev": "^3.0.0",
     "ember-animated": "^0.6.1",
-    "ember-auto-import": "^1.2.20",
+    "ember-auto-import": "^1.12.2",
     "ember-cli": "github:ember-cli/ember-cli#b5e38b6a30a1a065afe360b814b3e19207b90f8c",
     "ember-cli-app-version": "^3.2.0",
     "ember-cli-babel": "^7.8.0",
